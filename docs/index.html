@@ -18,17 +18,23 @@ header,footer{background:rgba(250,252,248,.94)}
 .weather-status{margin-left:auto;color:var(--muted);font-size:12px;max-width:100%}.weather-status button{border:1px solid var(--line);background:white;border-radius:6px;padding:4px 10px;color:var(--green);cursor:pointer;font:inherit}
 .background-credit{margin:18px 0 24px;font-size:12px;color:var(--muted);overflow-wrap:anywhere}.background-credit a{text-decoration:underline}
 @media(max-width:700px){main.wrap{margin:18px 12px 0;padding:26px 20px 1px}.weather{gap:12px 20px;padding:18px}.weather-status{margin-left:0;flex-basis:100%}.weather-main{font-size:24px}}
+
+.background-view{font:inherit;color:var(--green);border:1px solid #90b2a1;border-radius:9px;background:#ffffffc9;padding:7px 12px;cursor:pointer;white-space:nowrap}.background-view:disabled{opacity:.55;cursor:wait}nav{align-items:center;flex-wrap:wrap}
+.weather-forecast{flex-basis:100%;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}.forecast-day{background:#f3f7ef;border:1px solid var(--line);border-radius:12px;padding:16px 12px;min-width:0}.forecast-date{font-size:13px;font-weight:600}.forecast-name{font-size:14px;margin:9px 0}.forecast-temp{font-size:17px;font-weight:600;white-space:nowrap}.forecast-rain{font-size:12px;color:var(--muted);margin-top:6px}
+@media(max-width:850px){.header{flex-wrap:wrap;padding-top:18px;padding-bottom:18px;gap:16px}nav{gap:14px}.weather-forecast{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:500px){nav{width:100%;justify-content:space-between;font-size:13px}.weather-forecast{grid-template-columns:repeat(2,minmax(0,1fr))}.forecast-day:last-child{grid-column:1/-1}.weather-heading a{display:inline-block}.forecast-temp{font-size:16px}}
 </style>
 </head>
 <body>
 <div class="daily-background" id="daily-background" aria-hidden="true"></div>
-<header><div class="wrap header"><a class="brand" href="./index.html" aria-label="安庆石化三小导航首页"><span class="mark" aria-hidden="true">学</span><div><strong>安庆石化三小</strong><small>学习与教师常用导航</small></div></a><nav aria-label="主导航"><a href="#resources">常用资源</a><a class="optional" href="#school">学校资料</a></nav></div></header>
+<header><div class="wrap header"><a class="brand" href="./index.html" aria-label="安庆石化三小导航首页"><span class="mark" aria-hidden="true">学</span><div><strong>安庆石化三小</strong><small>学习与教师常用导航</small></div></a><nav aria-label="主导航"><a href="#resources">常用资源</a><a class="optional" href="#school">学校资料</a><button type="button" id="background-view" class="background-view" disabled title="正在加载当天背景图">查看当天背景图 ↗</button></nav></div></header>
 <main class="wrap">
 <div class="hero"><div><div class="eyebrow">学习 · 交流 · 成长</div><h1>让每一次学习，<br><span>从这里开始。</span></h1><p class="intro">把学习交流与教师常用资源放在一起，<br>少一点查找，多一点专注。</p></div><div class="clock"><div class="clock-label">安庆 · 北京时间</div><div id="time">--:--:--</div><div id="date">时间加载中</div></div></div>
 <section class="weather" aria-labelledby="weather-title">
-<div class="weather-heading"><h2 id="weather-title">安庆天气</h2><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">数据：Open-Meteo</a></div>
+<div class="weather-heading"><h2 id="weather-title">安庆天气 · 五天预报</h2><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">数据：Open-Meteo</a> · <a href="https://tianqi.2345.com/wea_history/58424.htm" target="_blank" rel="noopener noreferrer">历史天气报告 ↗</a></div>
 <div><div class="weather-main" id="weather-main">天气加载中</div><div class="weather-detail" id="weather-detail"></div></div>
 <div class="weather-status"><span id="weather-status" role="status">正在获取安庆天气…</span> <button type="button" id="weather-retry" hidden>重试</button></div>
+<div id="weather-forecast" class="weather-forecast" aria-label="今天起五天天气预报"></div>
 </section>
 <section class="feature" aria-labelledby="discussion-title"><div><small>共同学习 · 分享所知</small><h2 id="discussion-title">学习讨论区</h2><p>一个熟悉的交流入口，让问题得到讨论，让经验彼此传递。需登录访问。</p></div><a class="primary" href="https://2021.aqsh3x.com/chat.php">进入学习讨论区 &nbsp; ↗</a></section>
 <section id="resources" aria-labelledby="resources-title"><div class="section-head"><h2 id="resources-title">教师常用资源</h2><span>常用入口，触手可及</span></div><div class="cards">
@@ -41,7 +47,7 @@ header,footer{background:rgba(250,252,248,.94)}
 
 <p class="background-credit">背景：<a id="bing-credit" href="https://www.bing.com/" target="_blank" rel="noopener noreferrer">Bing 每日图片</a><span id="bing-status" role="status"> · 加载中</span></p>
 </main>
-<footer><div class="wrap footer"><span>安庆石化三小 · 学习与教师导航</span><div class="footer-links"><a href="http://lxj.aqde.net:88/">© Mr.Lee Degsin</a><a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener noreferrer">GPL-3.0</a><a href="https://github.com/jarodlee/aqsh3x/tree/main/docs" target="_blank" rel="noopener noreferrer">编辑此页 ↗</a></div></div></footer>
+<footer><div class="wrap footer"><span>安庆石化三小 · 学习与教师导航</span><div class="footer-links"><a href="https://lxj.ai">© Mr.Lee Degsin</a><a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener noreferrer">GPL-3.0</a><a href="https://github.com/jarodlee/aqsh3x/tree/main/docs" target="_blank" rel="noopener noreferrer">编辑此页 ↗</a></div></div></footer>
 <script>
 const clock=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
 const calendar=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',year:'numeric',month:'long',day:'numeric',weekday:'long'});
@@ -63,8 +69,22 @@ async function loadWeather(){
   if(weatherBusy)return;weatherBusy=true;
   const status=document.getElementById('weather-status'),retry=document.getElementById('weather-retry');retry.hidden=true;
   try{
-    const data=await fetchJSON('https://api.open-meteo.com/v1/forecast?latitude=30.51&longitude=117.05&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&timezone=Asia%2FShanghai');
+    const data=await fetchJSON('https://api.open-meteo.com/v1/forecast?latitude=30.51&longitude=117.05&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&forecast_days=5&timezone=Asia%2FShanghai');
     const w=data.current;if(!w||![w.temperature_2m,w.relative_humidity_2m,w.apparent_temperature,w.weather_code,w.wind_speed_10m].every(Number.isFinite)||typeof w.time!=='string')throw new Error('Invalid weather');
+    const d=data.daily,keys=['weather_code','temperature_2m_max','temperature_2m_min','precipitation_probability_max'];
+    if(!d||!Array.isArray(d.time)||d.time.length!==5||!keys.every(key=>Array.isArray(d[key])&&d[key].length===5&&d[key].every(Number.isFinite)))throw new Error('Invalid forecast');
+    const cards=d.time.map((day,i)=>{
+      if(!/^\d{4}-\d{2}-\d{2}$/.test(day))throw new Error('Invalid date');
+      const card=document.createElement('article');card.className='forecast-day';
+      const dateLabel=(i===0?'今天 · ':'')+new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',month:'numeric',day:'numeric',weekday:'short'}).format(new Date(day+'T12:00:00+08:00'));
+      for(const [className,text] of [
+        ['forecast-date',dateLabel],['forecast-name',weatherName(d.weather_code[i])],
+        ['forecast-temp',Math.round(d.temperature_2m_min[i])+'～'+Math.round(d.temperature_2m_max[i])+'°C'],
+        ['forecast-rain','降水概率 '+d.precipitation_probability_max[i]+'%']
+      ]){const line=document.createElement('div');line.className=className;line.textContent=text;card.appendChild(line)}
+      return card;
+    });
+    document.getElementById('weather-forecast').replaceChildren(...cards);
     document.getElementById('weather-main').textContent=Math.round(w.temperature_2m)+'°C · '+weatherName(w.weather_code);
     document.getElementById('weather-detail').textContent='体感 '+Math.round(w.apparent_temperature)+'°C　湿度 '+w.relative_humidity_2m+'%　风速 '+w.wind_speed_10m+' km/h';
     status.textContent='数据时间 '+w.time.replace('T',' ')+'（北京时间）';weatherLoaded=true;
@@ -72,7 +92,9 @@ async function loadWeather(){
 }
 document.getElementById('weather-retry').addEventListener('click',loadWeather);
 loadWeather();setInterval(loadWeather,20*60*1000);
-let backgroundBusy=false;
+let backgroundBusy=false,bingImageUrl='';
+const backgroundButton=document.getElementById('background-view');
+backgroundButton.addEventListener('click',()=>{if(bingImageUrl)window.open(bingImageUrl,'_blank','noopener,noreferrer')});
 async function loadBingBackground(){
   if(backgroundBusy)return;backgroundBusy=true;
   const status=document.getElementById('bing-status');
@@ -85,8 +107,9 @@ async function loadBingBackground(){
     const credit=document.getElementById('bing-credit');credit.textContent='Bing 每日图片 · '+(data.copyright||'查看图片来源');
     credit.href='https://www.bing.com/';
     if(data.copyright_link){const link=new URL(data.copyright_link);if(link.protocol==='https:'&&['www.bing.com','cn.bing.com','bing.com'].includes(link.hostname))credit.href=link.href}
+    bingImageUrl=url.href;backgroundButton.disabled=false;backgroundButton.title='在新窗口查看当天 Bing 背景原图';
     status.textContent='';
-  }catch(error){status.textContent=' · 每日图片暂时无法加载，稍后自动重试'}finally{backgroundBusy=false}
+  }catch(error){status.textContent=' · 每日图片暂时无法加载，稍后自动重试';if(!bingImageUrl)backgroundButton.title='背景图加载失败，稍后自动重试'}finally{backgroundBusy=false}
 }
 loadBingBackground();setInterval(loadBingBackground,30*60*1000);
 </script>
