@@ -6,12 +6,30 @@
 <title>安庆石化三小 · 学习与教师导航</title>
 <style>
 :root{--ink:#173c36;--green:#176552;--muted:#667971;--line:#dce6df;--paper:#f5f7f2}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible{outline:3px solid #bd841b;outline-offset:5px}.wrap{max-width:1140px;margin:auto;padding:0 32px}header{border-bottom:1px solid var(--line);background:#ffffffb3}.header{min-height:94px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:14px}.mark{width:44px;height:44px;background:var(--green);color:white;display:grid;place-items:center;border-radius:14px;font-size:24px;font-family:serif}.brand strong{font-size:20px;letter-spacing:2px}.brand small{display:block;font-size:11px;letter-spacing:2px;color:var(--muted)}nav{display:flex;gap:28px;font-size:14px;color:var(--muted)}main{padding-top:56px}.hero{display:grid;grid-template-columns:1fr 270px;gap:50px;align-items:center;padding-bottom:45px}.eyebrow{font-size:12px;letter-spacing:3px;color:var(--green);font-weight:600}h1{font-size:clamp(32px,4.5vw,50px);font-weight:600;line-height:1.35;letter-spacing:1px;margin:16px 0}h1 span{color:var(--green)}.intro{color:var(--muted);margin:0;max-width:580px}.clock{border-left:1px solid var(--line);padding:10px 0 10px 34px}.clock-label{font-size:12px;letter-spacing:2px;color:var(--muted)}#time{font-size:42px;font-variant-numeric:tabular-nums;line-height:1.5;font-weight:500}#date{font-size:13px;color:var(--muted)}.feature{background:var(--green);border-radius:24px;padding:36px 40px;color:white;display:flex;align-items:center;justify-content:space-between;gap:28px;position:relative;overflow:hidden}.feature:after{content:"";position:absolute;right:105px;top:-95px;width:300px;height:300px;border:1px solid #ffffff1a;border-radius:50%;pointer-events:none}.feature small{color:#d3e8d9;letter-spacing:3px;font-size:11px}.feature h2{font-size:28px;margin:10px 0}.feature p{font-size:14px;color:#e0ece3;margin:0}.primary{background:#f5efce;color:#244d3b;white-space:nowrap;padding:14px 24px;border-radius:12px;font-size:14px;font-weight:600;position:relative;z-index:1;transition:transform .2s}.primary:hover{transform:translateY(-3px)}section{scroll-margin-top:24px}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin:40px 0 20px}.section-head h2{font-size:21px;margin:0;font-weight:600}.section-head span{font-size:13px;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{display:flex;gap:18px;align-items:flex-start;background:white;border:1px solid var(--line);border-radius:18px;padding:25px;transition:transform .2s,border-color .2s,box-shadow .2s}.card:hover{transform:translateY(-3px);border-color:#90b2a1;box-shadow:0 10px 24px #163e3208}.icon{flex:none;width:44px;height:44px;border-radius:12px;background:#eef4ec;display:grid;place-items:center;color:var(--green)}svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.card h3{font-size:16px;margin:0 0 6px;font-weight:600}.card p{font-size:13px;color:var(--muted);margin:0}.arrow{margin-left:auto;color:#6e8c7b}.more{display:flex;justify-content:space-between;gap:30px;border:1px solid var(--line);border-radius:18px;padding:24px;margin:24px 0 48px;background:#edf2e9}.more strong{font-size:15px}.more p{font-size:13px;color:var(--muted);margin:5px 0 0}.more a{align-self:center;white-space:nowrap;font-size:14px;color:var(--green)}footer{border-top:1px solid var(--line);padding:24px 0 30px;color:var(--muted);font-size:12px}.footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-links{display:flex;gap:20px}footer a:hover{text-decoration:underline}.preview{font-size:12px;color:var(--muted);margin:0 0 18px} @media(max-width:700px){.wrap{padding:0 20px}.header{min-height:80px}.brand strong{font-size:17px}.brand small{font-size:9px;letter-spacing:1px}nav{gap:16px}nav .optional{display:none}main{padding-top:32px}.hero{grid-template-columns:1fr;gap:20px;padding-bottom:28px}.clock{border-left:0;padding:0;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}#time{font-size:24px}.clock-label{font-size:11px}#date{font-size:12px}.feature{padding:28px;align-items:flex-start;flex-direction:column;gap:22px}.feature h2{font-size:25px}.cards{grid-template-columns:1fr}.section-head{margin-top:32px}.section-head span{font-size:11px}.card{padding:22px}.more{align-items:flex-start;flex-direction:column;gap:16px}.more a{align-self:flex-start}.footer{gap:12px}}@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+body{min-height:100vh;isolation:isolate}
+.daily-background{position:fixed;inset:0;z-index:-2;background:var(--paper) center/cover no-repeat;pointer-events:none}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:rgba(245,247,242,.42);pointer-events:none}
+main.wrap{margin-top:28px;padding:36px 32px 1px;border-radius:24px;background:rgba(250,252,248,.9);box-shadow:0 16px 60px #173c3614}
+header,footer{background:rgba(250,252,248,.94)}
+.weather{margin:0 0 28px;padding:20px 24px;border:1px solid var(--line);border-radius:18px;background:#fffffff0;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.weather-heading h2{font-size:16px;margin:0}.weather-heading a{font-size:12px;color:var(--muted);text-decoration:underline}
+.weather-main{font-size:27px;font-weight:600}.weather-detail{font-size:13px;color:var(--muted)}
+.weather-status{margin-left:auto;color:var(--muted);font-size:12px;max-width:100%}.weather-status button{border:1px solid var(--line);background:white;border-radius:6px;padding:4px 10px;color:var(--green);cursor:pointer;font:inherit}
+.background-credit{margin:18px 0 24px;font-size:12px;color:var(--muted);overflow-wrap:anywhere}.background-credit a{text-decoration:underline}
+@media(max-width:700px){main.wrap{margin:18px 12px 0;padding:26px 20px 1px}.weather{gap:12px 20px;padding:18px}.weather-status{margin-left:0;flex-basis:100%}.weather-main{font-size:24px}}
 </style>
 </head>
 <body>
+<div class="daily-background" id="daily-background" aria-hidden="true"></div>
 <header><div class="wrap header"><a class="brand" href="./index.html" aria-label="安庆石化三小导航首页"><span class="mark" aria-hidden="true">学</span><div><strong>安庆石化三小</strong><small>学习与教师常用导航</small></div></a><nav aria-label="主导航"><a href="#resources">常用资源</a><a class="optional" href="#school">学校资料</a></nav></div></header>
 <main class="wrap">
 <div class="hero"><div><div class="eyebrow">学习 · 交流 · 成长</div><h1>让每一次学习，<br><span>从这里开始。</span></h1><p class="intro">把学习交流与教师常用资源放在一起，<br>少一点查找，多一点专注。</p></div><div class="clock"><div class="clock-label">安庆 · 北京时间</div><div id="time">--:--:--</div><div id="date">时间加载中</div></div></div>
+<section class="weather" aria-labelledby="weather-title">
+<div class="weather-heading"><h2 id="weather-title">安庆天气</h2><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">数据：Open-Meteo</a></div>
+<div><div class="weather-main" id="weather-main">天气加载中</div><div class="weather-detail" id="weather-detail"></div></div>
+<div class="weather-status"><span id="weather-status" role="status">正在获取安庆天气…</span> <button type="button" id="weather-retry" hidden>重试</button></div>
+</section>
 <section class="feature" aria-labelledby="discussion-title"><div><small>共同学习 · 分享所知</small><h2 id="discussion-title">学习讨论区</h2><p>一个熟悉的交流入口，让问题得到讨论，让经验彼此传递。需登录访问。</p></div><a class="primary" href="https://2021.aqsh3x.com/chat.php">进入学习讨论区 &nbsp; ↗</a></section>
 <section id="resources" aria-labelledby="resources-title"><div class="section-head"><h2 id="resources-title">教师常用资源</h2><span>常用入口，触手可及</span></div><div class="cards">
 <a class="card" href="http://www.ahjygl.gov.cn/CommonData/Index" target="_blank" rel="noopener noreferrer"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 15v2m4-6v6m4-10v10"/></svg></span><div><h3>安徽省教育公共数据</h3><p>教育公共数据查询入口</p></div><span class="arrow" aria-hidden="true">↗</span></a>
@@ -21,11 +39,55 @@
 </div></section>
 <section class="more" id="school" aria-label="学校资料"><div><strong>关于安庆石化三小</strong><p>从学校百科入口，查阅更多相关资料。需登录访问。</p></div><a href="https://2021.aqsh3x.com/MediaWiki/index.php?title=%E5%AE%89%E5%BA%86%E7%9F%B3%E5%8C%96%E4%B8%89%E5%B0%8F" target="_blank" rel="noopener noreferrer">查看学校资料 &nbsp; ↗</a></section>
 
+<p class="background-credit">背景：<a id="bing-credit" href="https://www.bing.com/" target="_blank" rel="noopener noreferrer">Bing 每日图片</a><span id="bing-status" role="status"> · 加载中</span></p>
 </main>
 <footer><div class="wrap footer"><span>安庆石化三小 · 学习与教师导航</span><div class="footer-links"><a href="http://lxj.aqde.net:88/">© Mr.Lee Degsin</a><a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener noreferrer">GPL-3.0</a><a href="https://github.com/jarodlee/aqsh3x/tree/main/docs" target="_blank" rel="noopener noreferrer">编辑此页 ↗</a></div></div></footer>
 <script>
 const clock=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false});
 const calendar=new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',year:'numeric',month:'long',day:'numeric',weekday:'long'});
 function tick(){const now=new Date();document.getElementById('time').textContent=clock.format(now);document.getElementById('date').textContent=calendar.format(now)}tick();setInterval(tick,1000);
+
+// Fixed Anqing coordinates; no visitor location permission is needed.
+async function fetchJSON(url){
+  const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),12000);
+  try{const response=await fetch(url,{signal:controller.signal});if(!response.ok)throw new Error('HTTP '+response.status);return await response.json()}finally{clearTimeout(timeout)}
+}
+function weatherName(code){
+  if(code===0)return '晴';if(code===1)return '大部晴朗';if(code===2)return '多云';if(code===3)return '阴';
+  if([45,48].includes(code))return '雾';if([51,53,55].includes(code))return '毛毛雨';if([56,57,66,67].includes(code))return '冻雨';
+  if([61,63,65].includes(code))return '雨';if([71,73,75,77].includes(code))return '雪';if([80,81,82].includes(code))return '阵雨';
+  if([85,86].includes(code))return '阵雪';if([95,96,99].includes(code))return '雷雨';return '天气信息';
+}
+let weatherBusy=false,weatherLoaded=false;
+async function loadWeather(){
+  if(weatherBusy)return;weatherBusy=true;
+  const status=document.getElementById('weather-status'),retry=document.getElementById('weather-retry');retry.hidden=true;
+  try{
+    const data=await fetchJSON('https://api.open-meteo.com/v1/forecast?latitude=30.51&longitude=117.05&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&timezone=Asia%2FShanghai');
+    const w=data.current;if(!w||![w.temperature_2m,w.relative_humidity_2m,w.apparent_temperature,w.weather_code,w.wind_speed_10m].every(Number.isFinite)||typeof w.time!=='string')throw new Error('Invalid weather');
+    document.getElementById('weather-main').textContent=Math.round(w.temperature_2m)+'°C · '+weatherName(w.weather_code);
+    document.getElementById('weather-detail').textContent='体感 '+Math.round(w.apparent_temperature)+'°C　湿度 '+w.relative_humidity_2m+'%　风速 '+w.wind_speed_10m+' km/h';
+    status.textContent='数据时间 '+w.time.replace('T',' ')+'（北京时间）';weatherLoaded=true;
+  }catch(error){if(!weatherLoaded)document.getElementById('weather-main').textContent='天气暂时无法加载';status.textContent=weatherLoaded?'更新失败，当前显示上次数据':'暂时无法获取天气，请稍后重试';retry.hidden=false}finally{weatherBusy=false}
+}
+document.getElementById('weather-retry').addEventListener('click',loadWeather);
+loadWeather();setInterval(loadWeather,20*60*1000);
+let backgroundBusy=false;
+async function loadBingBackground(){
+  if(backgroundBusy)return;backgroundBusy=true;
+  const status=document.getElementById('bing-status');
+  try{
+    // index=0 requests the latest daily image, rather than a random archive image.
+    const data=await fetchJSON('https://bing.biturl.top/?resolution=1920&format=json&index=0&mkt=zh-CN');
+    const url=new URL(data.url);if(url.protocol!=='https:'||!['www.bing.com','cn.bing.com','bing.com'].includes(url.hostname))throw new Error('Invalid image URL');
+    await new Promise((resolve,reject)=>{const img=new Image();const timeout=setTimeout(()=>reject(new Error('Image timeout')),15000);img.onload=()=>{clearTimeout(timeout);resolve()};img.onerror=()=>{clearTimeout(timeout);reject(new Error('Image failed'))};img.src=url.href});
+    document.getElementById('daily-background').style.backgroundImage='url('+JSON.stringify(url.href)+')';
+    const credit=document.getElementById('bing-credit');credit.textContent='Bing 每日图片 · '+(data.copyright||'查看图片来源');
+    credit.href='https://www.bing.com/';
+    if(data.copyright_link){const link=new URL(data.copyright_link);if(link.protocol==='https:'&&['www.bing.com','cn.bing.com','bing.com'].includes(link.hostname))credit.href=link.href}
+    status.textContent='';
+  }catch(error){status.textContent=' · 每日图片暂时无法加载，稍后自动重试'}finally{backgroundBusy=false}
+}
+loadBingBackground();setInterval(loadBingBackground,30*60*1000);
 </script>
 </body></html>
